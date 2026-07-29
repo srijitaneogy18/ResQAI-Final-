@@ -65,20 +65,11 @@ npm install
 npm run dev
 ```
 
-## 📸 Screenshots
-
-Add screenshots of:
-- Home Page
-- Dashboard
-- AI Assistant
-- Incident Reporting Page
-
 ## 👥 Team Members
 
 - Sagarika Roy Chowdhury
 - Suhana Roy
 - Suchita Bhattacharjee
-- (Add other team members if applicable)
 
 ## 👩‍💻 My Contribution
 
