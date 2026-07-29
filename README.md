@@ -1,16 +1,100 @@
-# React + Vite
+# 🚑 ResQAI – AI-Powered Emergency Response System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
+ResQAI is an AI-powered emergency response platform that helps users report incidents, receive intelligent assistance, and improve emergency response workflows. The system provides a simple and interactive interface for reporting emergencies while leveraging AI to support decision-making.
 
-Currently, two official plugins are available:
+## ✨ Features
+- 🤖 AI-powered emergency assistance
+- 🚨 Incident reporting system
+- 📊 Interactive dashboard
+- 🏠 Responsive home page
+- 🔐 User authentication
+- 📱 Modern and responsive UI
+- ⚡ Fast performance with Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
 
-## React Compiler
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### AI
+- Google Gemini API
 
-## Expanding the ESLint configuration
+### Libraries
+- Lucide React
+- Recharts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```
+src/
+ ├── components/
+ ├── pages/
+ ├── context/
+ ├── assets/
+ ├── App.jsx
+ └── main.jsx
+```
+
+## 🚀 Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/<owner>/<repository-name>.git
+```
+
+2. Navigate to the project
+
+```bash
+cd ResQAI
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+## 📸 Screenshots
+
+Add screenshots of:
+- Home Page
+- Dashboard
+- AI Assistant
+- Incident Reporting Page
+
+## 👥 Team Members
+
+- Sagarika Roy Chowdhury
+- Suhana Roy
+- Suchita Bhattacharjee
+- (Add other team members if applicable)
+
+## 👩‍💻 My Contribution
+
+- Developed React components
+- Worked on frontend development
+- Integrated AI functionality
+- Collaborated using Git & GitHub
+
+## 🔮 Future Improvements
+
+- Live emergency tracking
+- Hospital integration
+- Real-time notifications
+- Voice-based emergency reporting
+- Mobile application
+
+## 📄 License
+
+This project was developed for academic and hackathon purposes.
